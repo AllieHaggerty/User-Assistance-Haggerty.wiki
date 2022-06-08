@@ -1,9 +1,14 @@
+#Table of Contents
+1. [Table](##Table-Example)
+2. [Contact Info](##Contact-Me)
+
+
 # Title
 ## Subtitle
 Example Text
 
 
-## Table
+## Table Example
 | col1 | col2 | col3 |
 ---|---|--- 
 | abc | def | ghi |
